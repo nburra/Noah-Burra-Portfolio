@@ -9,18 +9,23 @@ Data Science student at Northeastern University specializing in AI, analytics, a
 ## Technical Skills
 
 ### Languages
+
 Python • SQL • R • JavaScript • HTML
 
 ### Analytics
+
 Data Visualization • Statistical Analysis • Predictive Modeling • Hypothesis Testing • A/B Testing
 
 ### AI & Machine Learning
+
 Machine Learning • NLP • Retrieval-Augmented Generation (RAG) • Prompt Engineering
 
 ### Databases
+
 PostgreSQL • MySQL • Neo4j • MongoDB
 
 ### Tools
+
 AWS • Docker • Tableau • Power BI • Git
 
 ---
@@ -59,6 +64,22 @@ Developed a Retrieval-Augmented Generation (RAG) chatbot that combines structure
 
 ---
 
+## Consumer Behavior & Retail Market Analysis
+
+**Business Problem**
+
+The COVID-19 pandemic created significant disruption across retail markets, changing consumer purchasing behavior, accelerating e-commerce adoption, and impacting business performance.
+
+**Solution**
+
+Analyzed U.S. retail market trends by integrating economic indicators, retail sales data, e-commerce performance, and public health datasets. Applied statistical modeling and visualization techniques to evaluate consumer behavior shifts, market disruption, and retail recovery patterns.
+
+**Technologies**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Statistical Modeling`
+
+---
+
 ## Spotify Graph-Based Recommendation Engine
 
 **Business Problem**
@@ -91,17 +112,24 @@ Developed a full-stack sports management application using Flask, MySQL, Docker,
 
 ---
 
-## Additional Projects
+## Diabetes Risk Prediction Analysis
 
-- COVID-19's Impact on Retail Sales
-- Diabetes Outcome Analysis
-- Predicting Academic Success
-- Comparing Suicide Rates
+**Business Problem**
+
+Early identification of diabetes risk can support preventative healthcare strategies and improve patient outcomes.
+
+**Solution**
+
+Developed and evaluated machine learning classification models to predict diabetes outcomes using patient health indicators. Compared Support Vector Machines, K-Nearest Neighbors, and Decision Trees while applying preprocessing, feature scaling, and hyperparameter optimization.
+
+**Technologies**
+
+`Python` `Pandas` `Scikit-learn` `Machine Learning` `GridSearchCV`
 
 ---
 
 ## Contact
 
-**LinkedIn:** https://linkedin.com/in/noahburra
+**LinkedIn:** [https://linkedin.com/in/noahburra](https://linkedin.com/in/noahburra)
 
-**Email:** noahpburra@gmail.com
+**Email:** [noahpburra@gmail.com](mailto\:noahpburra@gmail.com)
