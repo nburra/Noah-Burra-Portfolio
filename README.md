@@ -48,7 +48,7 @@ Analyzed Federal Reserve and NY Fed datasets using PostgreSQL and Python to unco
 
 ---
 
-## Drug Explorer AI Chatbot [View Repository](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
+## [Drug Explorer AI Chatbot](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
 
 **Business Problem**
 
@@ -64,7 +64,7 @@ Developed a Retrieval-Augmented Generation (RAG) chatbot that combines structure
 
 ---
 
-## Consumer Behavior & Retail Market Analysis
+## [U.S. Consumer Behavior & Retail Market Analysis](https://github.com/nburra/U.S.-Consumer-Behavior-Retail-Market-Analysis)
 
 **Business Problem**
 
@@ -80,7 +80,7 @@ Analyzed U.S. retail market trends by integrating economic indicators, retail sa
 
 ---
 
-## Spotify Graph-Based Recommendation Engine
+## [Spotify Graph-Based Recommendation Engine](https://github.com/nburra/Spotify-Recommendation-Engine)
 
 **Business Problem**
 
@@ -96,7 +96,7 @@ Designed a graph-based recommendation engine using Neo4j, Python, and Spotify au
 
 ---
 
-## Sports Management Application
+## [Sports Management Application](https://github.com/nburra/Sports-Management-Platform)
 
 **Business Problem**
 
@@ -112,7 +112,7 @@ Developed a full-stack sports management application using Flask, MySQL, Docker,
 
 ---
 
-## Diabetes Risk Prediction Analysis
+## [Diabetes Risk Prediction Analysis](https://github.com/nburra/Diabetes-Risk-Prediction-Analysis)
 
 **Business Problem**
 
