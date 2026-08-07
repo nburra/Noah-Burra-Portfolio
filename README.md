@@ -48,7 +48,7 @@ Analyzed Federal Reserve and NY Fed datasets using PostgreSQL and Python to unco
 
 ---
 
-## Drug Explorer AI Chatbot
+## Drug Explorer AI Chatbot [View Repository](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
 
 **Business Problem**
 
