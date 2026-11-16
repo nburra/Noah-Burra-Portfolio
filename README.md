@@ -15,10 +15,6 @@
 
 ## Projects
 
-### K-Shaped Consumer Credit Economy Analysis
-
-Investigated disparities in financial health across U.S. consumer segments by analyzing borrowing trends, credit performance, and delinquency patterns. Integrated economic indicators and consumer credit datasets from the Federal Reserve and Federal Reserve Bank of New York using Python, PostgreSQL, and SQL. Examined differences between prime and subprime borrowers to understand how aggregate economic indicators can obscure financial vulnerabilities across consumer groups. Developed an interactive dashboard to visualize historical credit trends, compare risk indicators, and communicate insights relevant to consumer lending and financial decision-making.
-
 ### [Drug Explorer AI Chatbot](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
 
 Developed an AI-powered medication information platform using Retrieval-Augmented Generation (RAG) to improve the accessibility and reliability of drug information. Designed a retrieval workflow that queries structured medication data from a MySQL database and provides relevant context to Llama 3.1 before generating responses, helping reduce hallucinations and improve response accuracy. Built an interactive Streamlit application that allows users to ask natural-language questions and receive context-aware medication information. Containerized the application using Docker, integrating database management, LLM orchestration, and user-facing functionality into a cohesive AI solution.
