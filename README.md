@@ -1,135 +1,46 @@
-# Noah-Burra-Portfolio
 
-### Data Science | Artificial Intelligence | Business Analytics
+# Noah Burra | Portfolio
 
-Data Science student at Northeastern University specializing in AI, analytics, and technology solutions.
-
----
+### Data Science @ Northeastern University
 
 ## Technical Skills
 
-### Languages
-
-Python • SQL • R • JavaScript • HTML
-
-### Analytics
-
-Data Visualization • Statistical Analysis • Predictive Modeling • Hypothesis Testing • A/B Testing
-
-### AI & Machine Learning
-
-Machine Learning • NLP • Retrieval-Augmented Generation (RAG) • Prompt Engineering
-
-### Databases
-
-PostgreSQL • MySQL • Neo4j • MongoDB
-
-### Tools
-
-AWS • Docker • Tableau • Power BI • Git
+**Languages:** Python, SQL, R, JavaScript, HTML/CSS, TypeScript  
+**Data Analytics:** Data Visualization, Statistical Analysis, Predictive Modeling, Regression Analysis, Hypothesis Testing, A/B Testing  
+**AI & Machine Learning:** Scikit-learn, NLP, Retrieval-Augmented Generation (RAG), LLMs, Prompt Engineering  
+**Databases:** PostgreSQL, MySQL, Neo4j, MongoDB, Redis  
+**Tools & Platforms:** AWS, Docker, Tableau, Power BI, Git, Streamlit, Flask
 
 ---
 
-# Featured Projects
+## Projects
 
-## K-Shaped Consumer Credit Economy Analysis
+### K-Shaped Consumer Credit Economy Analysis
 
-**Business Problem**
+Investigated disparities in financial health across U.S. consumer segments by analyzing borrowing trends, credit performance, and delinquency patterns. Integrated economic indicators and consumer credit datasets from the Federal Reserve and Federal Reserve Bank of New York using Python, PostgreSQL, and SQL. Examined differences between prime and subprime borrowers to understand how aggregate economic indicators can obscure financial vulnerabilities across consumer groups. Developed an interactive dashboard to visualize historical credit trends, compare risk indicators, and communicate insights relevant to consumer lending and financial decision-making.
 
-Aggregate consumer credit metrics masked significant differences in financial health across borrower segments.
+### [Drug Explorer AI Chatbot](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
 
-**Solution**
+Developed an AI-powered medication information platform using Retrieval-Augmented Generation (RAG) to improve the accessibility and reliability of drug information. Designed a retrieval workflow that queries structured medication data from a MySQL database and provides relevant context to Llama 3.1 before generating responses, helping reduce hallucinations and improve response accuracy. Built an interactive Streamlit application that allows users to ask natural-language questions and receive context-aware medication information. Containerized the application using Docker, integrating database management, LLM orchestration, and user-facing functionality into a cohesive AI solution.
 
-Analyzed Federal Reserve and NY Fed datasets using PostgreSQL and Python to uncover credit risk trends, evaluate delinquency indicators, and develop data-driven lending recommendations through an interactive dashboard.
+### [U.S. Consumer Behavior & Retail Market Analysis](https://github.com/nburra/U.S.-Consumer-Behavior-Retail-Market-Analysis)
 
-**Technologies**
+Conducted a data-driven market analysis examining the impact of COVID-19 on U.S. consumer spending, retail performance, and e-commerce adoption. Integrated economic, public health, and retail datasets from sources including the U.S. Census Bureau and Federal Reserve Economic Data (FRED) to investigate changing purchasing patterns and sector-level market disruptions. Applied regression analysis, predictive modeling, and data visualization techniques using Python to evaluate relationships between economic conditions and retail performance, forecast trends, and assess business resilience. Translated analytical findings into insights on consumer behavior, e-commerce growth, and retail recovery to support strategic business decision-making.
 
-`Python` `PostgreSQL` `SQL` `FRED API`
+### [Spotify Graph-Based Recommendation Engine](https://github.com/nburra/Spotify-Recommendation-Engine)
 
----
+Designed a graph-based music recommendation engine using Neo4j to model relationships between songs based on shared audio characteristics. Processed Spotify track data using Python and Pandas, identifying similarities between songs and establishing `SIMILAR_TO` relationships within a graph database. Developed Cypher queries to traverse similarity relationships, rank related tracks, and generate recommendations based on musical characteristics rather than popularity alone. Demonstrated how graph-based data modeling can support personalized recommendations and more flexible music discovery.
 
-## [Drug Explorer AI Chatbot](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
+### [Sports Management Application](https://github.com/nburra/Sports-Management-Platform)
 
-**Business Problem**
+Developed a full-stack sports management platform to centralize team information, user management, and operational workflows. Designed relational database schemas in MySQL to organize and maintain relationships between users, teams, and application records. Built REST APIs using Python and Flask to support database operations and communication between backend services and the application interface. Created an interactive Streamlit interface and containerized application components using Docker, demonstrating end-to-end development across database architecture, backend systems, and user-facing functionality.
 
-Traditional AI assistants can generate inaccurate or hallucinated medication information.
+### [Diabetes Risk Prediction Analysis](https://github.com/nburra/Diabetes-Risk-Prediction-Analysis)
 
-**Solution**
-
-Developed a Retrieval-Augmented Generation (RAG) chatbot that combines structured medical data with an LLM to provide more accurate, context-aware medication responses through an interactive Streamlit application.
-
-**Technologies**
-
-`Python` `MySQL` `Docker` `Streamlit` `Llama 3.1` `RAG`
-
----
-
-## [U.S. Consumer Behavior & Retail Market Analysis](https://github.com/nburra/U.S.-Consumer-Behavior-Retail-Market-Analysis)
-
-**Business Problem**
-
-The COVID-19 pandemic created significant disruption across retail markets, changing consumer purchasing behavior, accelerating e-commerce adoption, and impacting business performance.
-
-**Solution**
-
-Analyzed U.S. retail market trends by integrating economic indicators, retail sales data, e-commerce performance, and public health datasets. Applied statistical modeling and visualization techniques to evaluate consumer behavior shifts, market disruption, and retail recovery patterns.
-
-**Technologies**
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Statistical Modeling`
-
----
-
-## [Spotify Graph-Based Recommendation Engine](https://github.com/nburra/Spotify-Recommendation-Engine)
-
-**Business Problem**
-
-Music streaming platforms need scalable recommendation systems that help users discover relevant content beyond simple popularity rankings.
-
-**Solution**
-
-Designed a graph-based recommendation engine using Neo4j, Python, and Spotify audio features. Songs were modeled as graph nodes connected through similarity relationships, enabling personalized recommendations using Cypher graph traversal queries.
-
-**Technologies**
-
-`Python` `Neo4j` `Cypher` `Pandas` `Scikit-learn`
-
----
-
-## [Sports Management Application](https://github.com/nburra/Sports-Management-Platform)
-
-**Business Problem**
-
-Managing sports teams, users, and project information across multiple systems can be inefficient and difficult to scale.
-
-**Solution**
-
-Developed a full-stack sports management application using Flask, MySQL, Docker, and Streamlit. Designed relational database schemas, REST APIs, and an interactive interface to manage users, teams, and application workflows.
-
-**Technologies**
-
-`Python` `Flask` `MySQL` `Docker` `REST APIs` `Streamlit`
-
----
-
-## [Diabetes Risk Prediction Analysis](https://github.com/nburra/Diabetes-Risk-Prediction-Analysis)
-
-**Business Problem**
-
-Early identification of diabetes risk can support preventative healthcare strategies and improve patient outcomes.
-
-**Solution**
-
-Developed and evaluated machine learning classification models to predict diabetes outcomes using patient health indicators. Compared Support Vector Machines, K-Nearest Neighbors, and Decision Trees while applying preprocessing, feature scaling, and hyperparameter optimization.
-
-**Technologies**
-
-`Python` `Pandas` `Scikit-learn` `Machine Learning` `GridSearchCV`
+Developed supervised machine learning models to predict diabetes outcomes using patient health indicators and demographic characteristics. Conducted exploratory data analysis and preprocessing to evaluate feature distributions, identify relevant predictors, and prepare datasets for model training. Trained and compared K-Nearest Neighbors, Decision Trees, and Support Vector Machines using Python and Scikit-learn, applying feature scaling and GridSearchCV for hyperparameter optimization. Evaluated classification performance to compare algorithm effectiveness and explore the application of predictive modeling to diabetes risk identification.
 
 ---
 
 ## Contact
 
-**LinkedIn:** [https://linkedin.com/in/noahburra](https://linkedin.com/in/noahburra)
-
-**Email:** [noahpburra@gmail.com](mailto\:noahpburra@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/noahburra/) | [Email](mailto:noahpburra@gmail.com)
