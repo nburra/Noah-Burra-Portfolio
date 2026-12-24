@@ -15,6 +15,10 @@
 
 ## Projects
 
+### [The Ozempic Effect: GLP-1 Equity Research & Portfolio Strategy](https://github.com/nburra/The-Ozempic-Effect)
+
+Conducted an equity research and investment strategy project assessing how the rapid adoption of GLP-1 weight-loss drugs like Ozempic could affect a 23-stock consumer portfolio across the food, beverage, restaurant, retail, and fitness sectors. Analyzed SEC 10-K and 10-Q filings to build two original metrics: a product-mix exposure score based on each company's revenue from at-risk categories such as snacks, sugary drinks, and alcohol, and a management concern score tracking how openly leadership discusses weight-loss drugs. Performed an event study in Python on stock reactions to six FDA approvals and market-moving news events, then tested ridge regression and random forest models to see whether these factors could predict those reactions. Built an Excel scenario model to test whether the risk was already reflected in stock prices, delivering trim, hold, and buy recommendations in an executive-ready presentation.
+
 ### [Drug Explorer AI Chatbot](https://github.com/nburra/Drug-Explorer-AI-Chatbot)
 
 Developed an AI-powered medication information platform using Retrieval-Augmented Generation (RAG) to improve the accessibility and reliability of drug information. Designed a retrieval workflow that queries structured medication data from a MySQL database and provides relevant context to Llama 3.1 before generating responses, helping reduce hallucinations and improve response accuracy. Built an interactive Streamlit application that allows users to ask natural-language questions and receive context-aware medication information. Containerized the application using Docker, integrating database management, LLM orchestration, and user-facing functionality into a cohesive AI solution.
